@@ -6,5 +6,5 @@
 }
 ---
 
-Volunteer contact details are kept while the kitchen decides the rule.
-<!-- sources: ["Discovery revision 12","Monday’s chat"] -->
+Keep volunteer email and phone details, including in coordinator exports, for one year, then delete them. Shift history stays without names.
+<!-- sources: ["Maya’s answer","User note"] -->
